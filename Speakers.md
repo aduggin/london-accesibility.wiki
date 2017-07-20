@@ -28,7 +28,7 @@ Laura Carvajal explains how her team introduced accessibility to the Financial T
 
 ### September 2017
 
-#### Speaker
+#### Sareh Heidari, Developer at BBC News - AWAITING RESPONSE
 ##### Title
 
 #### Speaker
