@@ -1,14 +1,17 @@
 ## People to ask
+* Sareh Heidari ([@Sareh88](https://twitter.com/Sareh88)) - Accessibility user testing on BBC News
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility Posters
 * Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
-* Gwyn Jones ([@gtvjones](https://twitter.com/gtvjones)) - Approach to accessibility at National Archives UK
+* Gwyn Jones ([@gtvjones](https://twitter.com/gtvjones)) - Approach to accessibility at National Archives UK - http://blog.nationalarchives.gov.uk/blog/everyone-accessibility-digital/
 * Molly Watt
 * Ian Pouncey
 * Leonie Watson
 * Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
 * Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
 * Caroline Jarrett - Content for everyone
+* ???? - Asphasia (chat to James Buller)
+* Helen Milner‏
 
 ## Schedule
 
