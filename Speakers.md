@@ -2,6 +2,13 @@
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility Posters
 * Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
+* Gwyn Jones ([@gtvjones](https://twitter.com/gtvjones)) - Approach to accessibility at National Archives UK
+* Molly Watt
+* Ian Pouncey
+* Leonie Watson
+* Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
+* Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
+* Caroline Jarrett - Content for everyone
 
 ## Schedule
 
