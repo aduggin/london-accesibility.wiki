@@ -25,7 +25,7 @@ Laura Carvajal explains how her team introduced accessibility to the Financial T
 ##### What we learnt during usability testing with people with disabilities
 
 ### October 2017
-* Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
+* Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 
 #### Speaker
@@ -35,9 +35,8 @@ Laura Carvajal explains how her team introduced accessibility to the Financial T
 ##### Title
 
 ### November 2017
-
-* Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
+* Léonie Watson - Screen Readers
 
 #### Speaker
 ##### Title
@@ -46,9 +45,8 @@ Laura Carvajal explains how her team introduced accessibility to the Financial T
 ##### Title
 
 ### December 2017
-
+* Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
 * Jamie Knight - Cognitive accessibility 
-* ???? - Asphasia (chat to James Buller)
 
 #### Speaker
 ##### Title
