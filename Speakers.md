@@ -1,6 +1,4 @@
 ## People to ask
-* Sareh Heidari ([@Sareh88](https://twitter.com/Sareh88)) - Accessibility user testing on BBC News
-* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility Posters
 * Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
 * Gwyn Jones ([@gtvjones](https://twitter.com/gtvjones)) - Approach to accessibility at National Archives UK - http://blog.nationalarchives.gov.uk/blog/everyone-accessibility-digital/
@@ -15,7 +13,7 @@
 
 ## Schedule
 
-### August 8th 2017
+### September 11th 2017
 #### Laura Carvajal ([@lc512k](https://twitter.com/lc512k)), Senior Developer at the Financial Times - CONFIRMED
 ##### Yes, your site can (and should) be accessible: Lessons learned building FT.com
 
@@ -23,23 +21,48 @@ In 2016, the Financial Times launched a new version of its website to great succ
 
 Laura Carvajal explains how her team introduced accessibility to the Financial Times website, FT.com—and their journey from being generally oblivious about accessibility to making it a core part of their process across multiple divisions. Laura shares the the roadblocks encountered and lessons learned along the way as well as practical solutions you can implement in your project today, regardless of available time, resources, or support.
 
-#### BBC?
+#### Sareh Heidari ([@Sareh88](https://twitter.com/Sareh88)) and Catharine Green, BBC News - CONFIRMED
 ##### What we learnt during usability testing with people with disabilities
 
-### September 2017
-
-#### Sareh Heidari, Developer at BBC News - AWAITING RESPONSE
-##### Title
-
-#### Speaker
-##### Title
-
 ### October 2017
+* Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
+* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 
 #### Speaker
 ##### Title
 
 #### Speaker
 ##### Title
+
+### November 2017
+
+* Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
+* Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
+
+#### Speaker
+##### Title
+
+#### Speaker
+##### Title
+
+### December 2017
+
+* Jamie Knight - Cognitive accessibility 
+* ???? - Asphasia (chat to James Buller)
+
+#### Speaker
+##### Title
+
+#### Speaker
+##### Title
+
+### January 2017
+
+#### Speaker
+##### Title
+
+#### Speaker
+##### Title
+
 
  
