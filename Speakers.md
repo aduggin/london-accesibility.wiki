@@ -14,6 +14,11 @@
 * ???? - Asphasia (chat to James Buller)
 * Helen Milner‏
 
+## Topics
+* Understanding WCAG
+* WCAG 2.1
+* EU Directive
+
 ## Schedule
 
 ### September 11th 2017
