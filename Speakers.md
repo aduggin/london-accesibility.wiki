@@ -13,6 +13,7 @@
 * Caroline Jarrett - Content for everyone
 * ???? - Asphasia (chat to James Buller)
 * Helen Milner‏
+* [Seren Davies](https://twitter.com/ninjanails) Accessibility is more than just supporting screen readers. - https://www.stateofthebrowser.com/speakers/
 
 ## Topics
 * Understanding WCAG
