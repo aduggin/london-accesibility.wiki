@@ -15,7 +15,7 @@
 * Helen Milner‏
 * [Seren Davies](https://twitter.com/ninjanails) Accessibility is more than just supporting screen readers. - https://www.stateofthebrowser.com/speakers/
 * Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
-* Kate Glazebrook / RNIB - Our approach to makeing [beapplied.com](https://www.beapplied.com/) accessible 
+* Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
 
 ## Topics
 * Understanding WCAG
