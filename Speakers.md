@@ -14,6 +14,7 @@
 * ???? - Asphasia (chat to James Buller)
 * Helen Milner‏
 * [Seren Davies](https://twitter.com/ninjanails) Accessibility is more than just supporting screen readers. - https://www.stateofthebrowser.com/speakers/
+* Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
 
 ## Topics
 * Understanding WCAG
