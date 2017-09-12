@@ -1,4 +1,6 @@
 ## People to ask
+* Robin Christopherson - 
+* Alastair Campbell
 * Jan Buchal
   * https://www.youtube.com/watch?v=JJs-TKxi4cc
   * https://www.youtube.com/watch?v=akq4YkUIJcE
@@ -11,11 +13,11 @@
 * Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
 * Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
 * Caroline Jarrett - Content for everyone
-* ???? - Asphasia (chat to James Buller)
-* Helen Milner‏
+* Abi Roper - Asphasia (chat to James Buller)
 * [Seren Davies](https://twitter.com/ninjanails) Accessibility is more than just supporting screen readers. - https://www.stateofthebrowser.com/speakers/
 * Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
 * Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
+* Helen Milner‏
 
 ## Topics
 * Understanding WCAG
