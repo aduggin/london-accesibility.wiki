@@ -18,6 +18,7 @@
 * Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
 * Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
 * Helen Milner‏
+* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 
 ## Topics
 * Understanding WCAG
@@ -38,8 +39,14 @@ Laura Carvajal explains how her team introduced accessibility to the Financial T
 ##### What we learnt during usability testing with people with disabilities
 
 ### October 2017
-* Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
-* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
+#### Alastair Campbell ([@alastairc](https://twitter.com/alastairc)) , Director of Accessibility at Nomensa
+##### Future Accessibility
+
+The web has changed a great deal since 2008 when version 2 of the Web Content Accessibility Guidelines (WCAG 2.0) was released to the world. There are a multitude of devices going beyond the desktop computing paradigm standard at the time, and the guidelines need to tackle this new world.
+
+Alastair will take an interaction-first approach to explaining the new guidelines, outlining the issues people have that are not covered by the guidelines yet, and how to tackle those as designers and developers.
+
+WCAG 2.1 is due to be released in mid-2018, but the draft should be firming up by the end of the year, so it is a good chance to see the progress and understand the changes coming up.
 
 #### Speaker
 ##### Title
