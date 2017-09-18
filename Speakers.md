@@ -1,6 +1,5 @@
 ## People to ask
 * Robin Christopherson - 
-* Alastair Campbell
 * Jan Buchal
   * https://www.youtube.com/watch?v=JJs-TKxi4cc
   * https://www.youtube.com/watch?v=akq4YkUIJcE
