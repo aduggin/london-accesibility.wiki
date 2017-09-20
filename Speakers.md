@@ -18,8 +18,7 @@
 * Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
 * Helen Milner‏
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
-* Frank Viljoen - I would also be willing to talk about my project which is creating a revolutionary new digital communication channel for but not exclusive to the Deaf and Hard of Hearing community building a gateway to accessibility and inclusion in the physical world.
-
+* Frank Viljoen - [Life-Changing Digital Communication Channel](https://www.independentliving.co.uk/guest-blog/life-changing-digital-communication-channel/)
 
 ## Topics
 * Understanding WCAG
