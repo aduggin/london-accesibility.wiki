@@ -1,4 +1,6 @@
 ## People to ask
+* David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
+* David Swallow - WCAG 2.0 and Developers pHD [@davidofyork](https://twitter.com/davidofyork)
 * Jon Gibbins ([@dotjay](https://twitter.com/dotjay)) - Native Mobile App accessibility
 * Robin Christopherson - 
 * Jan Buchal
