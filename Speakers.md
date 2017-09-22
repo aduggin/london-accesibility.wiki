@@ -1,5 +1,5 @@
 ## People to ask
-* Jon Gibbins - Native Mobile App accessibility
+* Jon Gibbins [@dotjay](https://twitter.com/dotjay) - Native Mobile App accessibility
 * Robin Christopherson - 
 * Jan Buchal
   * https://www.youtube.com/watch?v=JJs-TKxi4cc
