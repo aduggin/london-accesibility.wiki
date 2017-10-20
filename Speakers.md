@@ -15,13 +15,15 @@
 * Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
 * Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
 * Caroline Jarrett - Content for everyone
-* Abi Roper - Asphasia (chat to James Buller)
+* Abi Roper - Asphasia
+
 * [Seren Davies](https://twitter.com/ninjanails) Accessibility is more than just supporting screen readers. - https://www.stateofthebrowser.com/speakers/
 * Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
 * Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
 * Helen Milner‏
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 * Frank Viljoen - [Life-Changing Digital Communication Channel](https://www.independentliving.co.uk/guest-blog/life-changing-digital-communication-channel/)
+* Chris Packham - Aspergers and Me 
 
 ## Topics
 * Understanding WCAG
