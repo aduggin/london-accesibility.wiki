@@ -1,3 +1,12 @@
+## Dates
+* 11 September - 6:30 - 9:00 - max capacity 150
+* 17 October – 6.00-9.30 – both rooms- max capacity – 180
+* 22 November – 6.00-9.30 – both rooms- max capacity – 180
+* 19 December – 6.00 – 9.30 – large room only – think we mentioned doing this with round tables? Round tables 
+* capacity = 80 Theatre style = 100
+* 15 January – 6.00-9.30  - large room only – 120
+* 12 February – 6.00 -9.30 – both rooms – max capacity – 180
+
 ## People to ask
 * David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
 * David Swallow - WCAG 2.0 and Developers pHD [@davidofyork](https://twitter.com/davidofyork)
