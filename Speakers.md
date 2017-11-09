@@ -28,7 +28,7 @@
 * ?? Jamie Knight - cognitive accessibility
 
 ### ?? March 2018
-* Henny Swan - inclusive design systems
+* Henny Swan - inclusive design principles
 * ?? GDS Design System
 * ?? Sophie Boyd - User Research
 
