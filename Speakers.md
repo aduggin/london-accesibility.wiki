@@ -33,6 +33,7 @@
 * Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
 * Frank Viljoen - [Life-Changing Digital Communication Channel](https://www.independentliving.co.uk/guest-blog/life-changing-digital-communication-channel/)
 * Chris Packham - Aspergers and Me 
+* Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
 
 ## Topics
 * Understanding WCAG
@@ -62,39 +63,27 @@ Alastair will take an interaction-first approach to explaining the new guideline
 
 WCAG 2.1 is due to be released in mid-2018, but the draft should be firming up by the end of the year, so it is a good chance to see the progress and understand the changes coming up.
 
-#### Speaker
-##### Title
+#### Ed/Rob and Theo, GDS
+##### Building and Accessible Autocomplete
 
-#### Speaker
-##### Title
+### 22 November 2017
+* Karwai Pun, Simon Castillo and Megan Rodgers - Dos and Don'ts on designing for accessibility
+* Simon Wheatcroft - Tech enabling the impossible
 
-### November 2017
+### 19 December 2017
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
-* Léonie Watson - Screen Readers
+* Accessibility Quiz
 
-#### Speaker
-##### Title
+### 15 January 2018
+* Heydon Pickering - something about accessibility and design process.
 
-#### Speaker
-##### Title
+### 12 February 2018
+* insert - insert
+* insert - insert
 
-### December 2017
-* Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
-* Jamie Knight - Cognitive accessibility 
-
-#### Speaker
-##### Title
-
-#### Speaker
-##### Title
-
-### January 2017
-
-#### Speaker
-##### Title
-
-#### Speaker
-##### Title
+### March 2018
+* insert - insert
+* insert - insert
 
 
  
