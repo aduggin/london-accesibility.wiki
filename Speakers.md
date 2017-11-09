@@ -25,7 +25,7 @@
 
 ### 12 February 2018
 * ?? Leonie Watson - accessibility mechanics
-* ?? Sophie Boyd - user research
+* ?? Jamie Knight - cognitive accessibility
 
 ### ?? March 2018
 * insert - insert
