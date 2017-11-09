@@ -33,7 +33,7 @@
 * David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
 * David Swallow - WCAG 2.0 and Developers pHD [@davidofyork](https://twitter.com/davidofyork)
 * Jon Gibbins ([@dotjay](https://twitter.com/dotjay)) - Native Mobile App accessibility
-* Robin Christopherson - 
+* Robin Christopherson - [Out with accessibility - In with inclusive design](https://www.youtube.com/watch?v=56zCnwj58e4)
 * Jan Buchal
   * https://www.youtube.com/watch?v=JJs-TKxi4cc
   * https://www.youtube.com/watch?v=akq4YkUIJcE
