@@ -28,8 +28,9 @@
 * ?? Jamie Knight - cognitive accessibility
 
 ### ?? March 2018
-* insert - insert
-* insert - insert
+* Henny Swan - inclusive design systems
+* ?? GDS Design System
+* ?? Sophie Boyd - User Research
 
 ## People to ask
 * David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
