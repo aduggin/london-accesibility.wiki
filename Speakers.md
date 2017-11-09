@@ -7,6 +7,27 @@
 * 15 January – 6.00-9.30  - large room only – 120
 * 12 February – 6.00 -9.30 – both rooms – max capacity – 180
 
+## Schedules
+
+### 22 November 2017
+* Karwai Pun, Simon Castillo and Megan Rodgers - Dos and Don'ts on designing for accessibility
+* Simon Wheatcroft - Tech enabling the impossible
+
+### 19 December 2017
+* Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
+* Accessibility Quiz
+
+### 15 January 2018
+* Heydon Pickering - something about accessibility and design process.
+
+### 12 February 2018
+* insert - insert
+* insert - insert
+
+### March 2018
+* insert - insert
+* insert - insert
+
 ## People to ask
 * David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
 * David Swallow - WCAG 2.0 and Developers pHD [@davidofyork](https://twitter.com/davidofyork)
@@ -66,24 +87,6 @@ WCAG 2.1 is due to be released in mid-2018, but the draft should be firming up b
 #### Ed/Rob and Theo, GDS
 ##### Building and Accessible Autocomplete
 
-### 22 November 2017
-* Karwai Pun, Simon Castillo and Megan Rodgers - Dos and Don'ts on designing for accessibility
-* Simon Wheatcroft - Tech enabling the impossible
-
-### 19 December 2017
-* Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
-* Accessibility Quiz
-
-### 15 January 2018
-* Heydon Pickering - something about accessibility and design process.
-
-### 12 February 2018
-* insert - insert
-* insert - insert
-
-### March 2018
-* insert - insert
-* insert - insert
 
 
  
