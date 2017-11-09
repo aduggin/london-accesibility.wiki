@@ -16,14 +16,16 @@
 
 ### 19 December 2017
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
+* ?? Frank Viljoen - A brand new Digital Communications channel for Deaf, Hard of Hearing individuals & Sight Loss community
 * Accessibility Quiz
 
 ### 15 January 2018
 * Heydon Pickering - something about accessibility and design process.
+* ?? Barclays/Open Inclusion - using data to influence accessibility
 
 ### 12 February 2018
-* insert - insert
-* insert - insert
+* ?? Leonie Watson - accessibility mechanics
+* ?? Sophie Boyd - user research
 
 ### ?? March 2018
 * insert - insert
