@@ -10,6 +10,7 @@
 ## Schedules
 
 ### 22 November 2017
+* Peter Abrahams - How to improve accessibility education
 * Karwai Pun, Simon Castillo and Megan Rodgers - Dos and Don'ts on designing for accessibility
 * Simon Wheatcroft - Tech enabling the impossible
 
