@@ -21,7 +21,7 @@
 
 ### 15 January 2018
 * Heydon Pickering - something about accessibility and design process.
-* Barclays - Paul Smythe
+* Barclays - Paul Smyth
 
 ### 12 February 2018
 * ?? Leonie Watson - accessibility mechanics
