@@ -33,6 +33,8 @@
 * ?? Sophie Boyd - User Research
 
 ## People to ask
+* Molly Watt
+* Alex and Tim - Design Systems and components
 * https://twitter.com/AtifChoudhury
 * David Sloan - User Research [@sloandr](https://twitter.com/sloandr)
 * David Swallow - WCAG 2.0 and Developers pHD [@davidofyork](https://twitter.com/davidofyork)
@@ -44,11 +46,9 @@
 * Henny Swan ([@iheni](https://twitter.com/iheni))- Behind the Velvet Rope
 * Hector Minto ([@hminto](https://twitter.com/hminto)) - Assistive Technology
 * Gwyn Jones ([@gtvjones](https://twitter.com/gtvjones)) - Approach to accessibility at National Archives UK - http://blog.nationalarchives.gov.uk/blog/everyone-accessibility-digital/
-* Molly Watt
+
 * Ian Pouncey
 * Leonie Watson
-* Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
-* Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
 * Caroline Jarrett - Content for everyone
 * Abi Roper - Asphasia
 
@@ -56,10 +56,15 @@
 * Sophie Boyd [Researching with people with access needs](http://uxcambridge.net/2017/sessions/index.php?session=57)
 * Kate Glazebrook / RNIB - Our approach to making [beapplied.com](https://www.beapplied.com/) accessible 
 * Helen Milner‏
-* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
-* Frank Viljoen - [Life-Changing Digital Communication Channel](https://www.independentliving.co.uk/guest-blog/life-changing-digital-communication-channel/)
 * Chris Packham - Aspergers and Me 
 * Kate Whalen, Simon Adcock and Shaun Dillon - Accessibility at the Guardian, https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian
+
+### Already spoken
+* Karwai Pun ([@krwpn](https://twitter.com/krwpn))- Accessibility at HO / Accessibility Posters, https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
+* Frank Viljoen - [Life-Changing Digital Communication Channel](https://www.independentliving.co.uk/guest-blog/life-changing-digital-communication-channel/)
+* Simon Wheatcroft ([@andadapt](https://twitter.com/andadapt))
+* Ian Hamilton ([@ianhamilton_](https://twitter.com/ianhamilton_)) - Accessibility and gaming
+
 
 ## Topics
 * Understanding WCAG
