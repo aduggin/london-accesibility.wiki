@@ -37,7 +37,7 @@
 * BBC iplayer
 * An attendee asked through David
 * Hex Productions (local councils)
-* When not to use wai-aria
+* When not to use wai-aria / Amazon dev
 
 ## People to ask
 * Molly Watt
