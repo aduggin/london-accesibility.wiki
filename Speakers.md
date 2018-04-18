@@ -32,6 +32,13 @@
 * ?? GDS Design System
 * ?? Sophie Boyd - User Research
 
+## People who have asked to speak
+* Orla, MyClearText
+* BBC iplayer
+* An attendee asked through David
+* Hex Productions (local councils)
+* When not to use wai-aria
+
 ## People to ask
 * Molly Watt
 * Alex and Tim - Design Systems and components
